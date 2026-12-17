@@ -6,7 +6,7 @@
 FROM docker.io/postgres:18.7-trixie AS postgis
 
 ENV POSTGIS_MAJOR=3
-ENV POSTGIS_VERSION=3.6.4+dfsg-2.pgdg13+1
+ENV POSTGIS_VERSION=3.7.0+dfsg-3.pgdg13+1
 
 RUN apt-get update \
       && apt-cache showpkg postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR \
