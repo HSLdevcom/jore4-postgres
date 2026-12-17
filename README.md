@@ -77,6 +77,7 @@ Secrets:
 | db-jore3importer-username  | dbjore3importer | Name of the database user for the jore3 importer microservice           |
 | db-jore3importer-password  | \*\*\*          | Password of the database user for the jore3 importer microservice       |
 | db-jore3importer-name      | importerdb      | Name of the (internal) database used by the jore3 importer microservice |
+| db-jore4-main-name         | jore4main       | Name of the consolidated JORE4 database                                 |
 | db-hasura-username         | dbhasura        | Name of the database user for the hasura microservice                   |
 | db-hasura-password         | \*\*\*          | Password of the database user for the hasura microservice               |
 | db-hasura-name             | jore4db         | Name of the (internal) database used by the hasura microservice         |
